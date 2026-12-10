@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Hospital Bill Calculator</string>
+    <string name="header_title">Hospital Bill Calculator</string>
+    <string name="header_subtitle">Calculate Your Hospital Expenses</string>
+    <string name="hospital_icon_desc">Hospital medical icon</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_loading_text">Loading…</string>
+    <string name="splash_developed_by">Developed by Abhishek</string>
+
+    <!-- Patient Details -->
+    <string name="section_patient_title">Patient Details</string>
+    <string name="label_patient_name">Patient Name *</string>
+    <string name="hint_patient_name">e.g. Rahul Sharma</string>
+    <string name="label_patient_age">Age (Years)</string>
+    <string name="hint_patient_age">e.g. 32</string>
+    <string name="label_patient_phone">Contact Number</string>
+    <string name="hint_patient_phone">e.g. 9876543210</string>
+    <string name="label_patient_department">Department / Ward</string>
+    <string name="hint_patient_department">e.g. General Medicine</string>
+    <string name="patient_default_name">Walk-in Patient</string>
+    <string name="patient_not_provided">N/A</string>
+    <string name="patient_age_years">%1$s yrs</string>
+
+    <!-- Calculator Inputs & Buttons -->
+    <string name="section_charges_title">Enter Medical Charges</string>
+    <string name="label_consultation_fees">Consultation Fees (₹) *</string>
+    <string name="hint_consultation_fees">e.g. 500</string>
+    <string name="label_medicine_charges">Medicine Charges (₹) *</string>
+    <string name="hint_medicine_charges">e.g. 350</string>
+    <string name="label_lab_charges">Laboratory Test Charges (₹) *</string>
+    <string name="hint_lab_charges">e.g. 250</string>
+
+    <string name="btn_calculate_bill">Calculate Bill</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_bill_history">Bill History</string>
+    <string name="btn_generate_pdf_bill">Generate PDF Bill</string>
+
+    <!-- Invoice Summary -->
+    <string name="bill_summary_title">Detailed Bill Summary</string>
+    <string name="invoice_hospital_heading">Hospital Bill Invoice</string>
+    <string name="invoice_bill_number_format">Bill No: %1$s</string>
+    <string name="invoice_bill_date_format">Date: %1$s</string>
+    <string name="summary_patient_name_label">Patient Name:</string>
+    <string name="summary_patient_age_label">Age:</string>
+    <string name="summary_patient_phone_label">Contact:</string>
+    <string name="summary_patient_department_label">Department:</string>
+    <string name="summary_consultation_label">Consultation Fees:</string>
+    <string name="summary_medicine_label">Medicine Charges:</string>
+    <string name="summary_lab_label">Laboratory Test Charges:</string>
+    <string name="summary_lab_charges_label">Laboratory Test Charges:</string>
+    <string name="summary_total_label">Total Hospital Bill:</string>
+
+    <!-- PDF Generation & Sharing -->
+    <string name="pdf_footer_text">Generated using Hospital Bill Calculator</string>
+    <string name="pdf_share_subject">Hospital Bill Invoice (%1$s)</string>
+    <string name="pdf_share_body">Please find attached Hospital Bill Invoice %1$s for %2$s. Total Hospital Bill: %3$s.</string>
+    <string name="pdf_share_chooser_title">Share Hospital Bill PDF</string>
+    <string name="error_no_bill_to_export">Please calculate a bill before generating a PDF.</string>
+    <string name="error_pdf_generation_failed">Failed to generate PDF bill. Please try again.</string>
+
+    <!-- Bill History & Details -->
+    <string name="title_bill_history">Bill History</string>
+    <string name="subtitle_bill_history">Recent Calculated Hospital Bills</string>
+    <string name="history_item_breakdown">Consult: %1$s  •  Med: %2$s  •  Lab: %3$s</string>
+    <string name="history_tap_to_view">Tap to view invoice</string>
+    <string name="empty_history_title">No Bills Saved Yet</string>
+    <string name="empty_history_subtitle">Calculated hospital bills will automatically appear here.</string>
+    <string name="title_bill_details">Bill Details</string>
+    <string name="subtitle_bill_details">Saved Hospital Invoice</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="error_bill_not_found">Unable to load selected bill.</string>
+
+    <!-- Validation Errors -->
+    <string name="error_empty_patient_name">Please enter patient name</string>
+    <string name="error_invalid_patient_age">Enter a valid age between 1 and 150</string>
+    <string name="error_invalid_patient_phone">Enter a valid 10–15 digit contact number</string>
+    <string name="error_empty_consultation">Please enter consultation fees</string>
+    <string name="error_empty_medicine">Please enter medicine charges</string>
+    <string name="error_empty_lab">Please enter laboratory test charges</string>
+    <string name="error_negative_consultation">Consultation fees cannot be negative</string>
+    <string name="error_negative_medicine">Medicine charges cannot be negative</string>
+    <string name="error_negative_lab">Laboratory charges cannot be negative</string>
+    <string name="error_invalid_consultation">Enter a valid number for consultation fees</string>
+    <string name="error_invalid_medicine">Enter a valid number for medicine charges</string>
+    <string name="error_invalid_lab">Enter a valid number for laboratory charges</string>
+    <string name="error_fix_inputs">Please correct the highlighted fields before calculating.</string>
+</resources>

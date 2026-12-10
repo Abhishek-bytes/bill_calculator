@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme with Medical Blue and White palette. -->
+    <style name="Base.Theme.Bill_calculator_24bhi10006" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/medical_blue_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/medical_blue_light</item>
+        <item name="colorOnPrimaryContainer">@color/medical_blue_dark</item>
+        <item name="android:colorBackground">@color/medical_blue_surface</item>
+        <item name="android:statusBarColor">@color/medical_blue_dark</item>
+    </style>
+
+    <style name="Theme.Bill_calculator_24bhi10006" parent="Base.Theme.Bill_calculator_24bhi10006" />
+
+    <style name="Theme.Bill_calculator_24bhi10006.Splash" parent="Base.Theme.Bill_calculator_24bhi10006">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+        <item name="android:statusBarColor">@color/medical_blue_dark</item>
+        <item name="android:navigationBarColor">@color/medical_blue_accent</item>
+    </style>
+</resources>
